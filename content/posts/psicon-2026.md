@@ -72,9 +72,9 @@ Hotel and Conference Center and the Hilton Garden Inn Atlanta Midtown are the mo
 - 4:16--4:35 --- Austin M. Wallace, Georgia Tech, F-SAPT(DFT) GPU
 - 4:35--4:54 --- Andy Jiang, Univ. of Georgia, Recent Developments in Local Pair Natural Coupled-Cluster Theory
 - 4:54--5:13 --- Konstantin Komarov, REKS Studio: A Unified Framework for Ground and Excited States of Strongly Correlated Systems Enabled by Automated Symbolic Derivation of Ensemble DFT (REKS/SSR) Methods. Multireference accuracy, DFT-like scalability, Benchmarked performance.
-- 5:13--5:32 --- Matthew Ward, Univ. of Memphis, The Search for Local Minima in Hartree-Fock
-- 5:32--5:48 --- Nathan Gillispie, Univ. of Memphis, 𝜓, myself and 𝑖: the status of complex wavefunctions in Psi4
-- 5:48--6:07 --- Mitchell Lahm, Univ. of Georgia, New developments in the Concordant Mode Approach
+- 5:13--5:21 --- Matthew Ward, Univ. of Memphis, The Search for Local Minima in Hartree-Fock
+- 5:21--5:37 --- Nathan Gillispie, Univ. of Memphis, 𝜓, myself and 𝑖: the status of complex wavefunctions in Psi4
+- 5:37--5:56 --- Mitchell Lahm, Univ. of Georgia, New developments in the Concordant Mode Approach
 - dinner, on your own. possibly [Chattahoochee Food Works](https://chattahoocheefoodworks.com/) at [1235 Chattahoochee Ave NW](https://www.google.com/maps/place/Chattahoochee+Food+Works/@33.8028215,-84.4285915,15z/data=!4m6!3m5!1s0x88f505ea76b23673:0xb88beeb8b09948b8!8m2!3d33.8028215!4d-84.4285915!16s%2Fg%2F11hnqy68c9?entry=ttu)
 
 
